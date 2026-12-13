@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Removed the vscp submodule; the build never used it
 - The vscp submodule (vscp) points to the latest vscp master (d75d4f5c6)
 - Updated copyright (d1a6dd5)
 - Added submodule (e251654)
