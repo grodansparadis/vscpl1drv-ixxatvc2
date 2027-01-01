@@ -23,4 +23,4 @@ On Linux, use IXXAT's SocketCAN driver; a copy of its sources is in the
 | `socketcan/` | IXXAT's SocketCAN driver sources for Linux. |
 
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB. MIT license.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB. MIT license.
